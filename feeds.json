@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-01T03:25:16.400913+00:00",
+  "updated": "2026-12-01T21:43:36.869148+00:00",
   "items": [
+    {
+      "title": "There’s a catch with smaller AI data centers",
+      "link": "https://gradientflow.com/would-40-small-data-centers-beat-one-giant-one/",
+      "date": "2026-12-01T14:00:44+00:00",
+      "desc": "AI Data Centers Keep Getting Bigger. What If They Didn’t? I&#8217;ve written about the growing opposition to AI data centers, and about the gap between announced capacity and what actually gets built.",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
+    {
+      "title": "What Did Your Agent Actually Do?",
+      "link": "https://gradientflow.com/what-did-your-agent-actually-do-olki/",
+      "date": "2026-12-01T12:00:42+00:00",
+      "desc": "AI coding agents can pack file reads, code changes, tests, and network requests into a single shell command. Many logs record only that the tool ran, leaving teams with little detail about what happen",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "My recent talks on the state of post-training & open models",
       "link": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
@@ -128,15 +146,6 @@
       "sourceColor": "#7c3aed"
     },
     {
-      "title": "AI Is Speeding Up the Teams Building AI",
-      "link": "https://gradientflow.com/metr-anthropic-2026/",
-      "date": "2026-11-06T12:00:47+00:00",
-      "desc": "Between August and October 2026, a small team from METR spent 11 weeks examining whether AI was accelerating research and development at Anthropic. They reviewed internal performance data for released",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
       "title": "How big is the open model economy today?",
       "link": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
       "date": "2026-11-04T16:35:44",
@@ -144,15 +153,6 @@
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
-    },
-    {
-      "title": "Your AI Passed the Test. Did It Do the Job?",
-      "link": "https://gradientflow.com/your-ai-passed-the-test-did-it-do-the-job/",
-      "date": "2026-11-04T13:30:22+00:00",
-      "desc": "At the recent AI Conference, Ion Stoica described a coding agent that made a key-value store, a simple database, roughly six times faster. It passed the tests, but there was a catch: the agent had sto",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
     },
     {
       "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
