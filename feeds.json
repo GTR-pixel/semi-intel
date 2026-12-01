@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-30T12:45:56.393137+00:00",
+  "updated": "2026-12-01T03:25:16.400913+00:00",
   "items": [
+    {
+      "title": "My recent talks on the state of post-training & open models",
+      "link": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "date": "2026-11-30T14:15:28",
+      "desc": "Some things I&#8217;ve spent a lot of time on in the last few months.",
+      "source": "Interconnects",
+      "sourceId": "interconnects",
+      "sourceColor": "#16a34a"
+    },
+    {
+      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "link": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "date": "2026-11-30T13:31:36+00:00",
+      "desc": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at g",
+      "source": "Import AI",
+      "sourceId": "import-ai",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "What Is an Agent Data Runtime?",
       "link": "https://gradientflow.com/what-is-an-agent-data-runtime/",
@@ -263,15 +281,6 @@
       "sourceColor": "#16a34a"
     },
     {
-      "title": "Import AI 473: The US’s superintelligence strategy; human brain in a mouse skull; and machine hermeneutics",
-      "link": "https://jack-clark.net/2026/09/21/import-ai-473-the-uss-superintelligence-strategy-human-brain-in-a-mouse-skull-and-machine-hermeneutics/",
-      "date": "2026-09-21T12:31:04+00:00",
-      "desc": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now RAND thinks the be",
-      "source": "Import AI",
-      "sourceId": "import-ai",
-      "sourceColor": "#7c3aed"
-    },
-    {
       "title": "The current balance of power in open models",
       "link": "https://www.interconnects.ai/p/the-current-balance-of-power-in-open",
       "date": "2026-09-21T11:56:56",
@@ -303,15 +312,6 @@
       "link": "https://www.interconnects.ai/p/one-resignation-turned-the-embers",
       "date": "2026-09-10T15:28:52",
       "desc": "Some quick notes on a truly weird week.",
-      "source": "Interconnects",
-      "sourceId": "interconnects",
-      "sourceColor": "#16a34a"
-    },
-    {
-      "title": "When will average people feel AI’s impact?",
-      "link": "https://www.interconnects.ai/p/when-will-average-people-feel-ais",
-      "date": "2026-09-09T11:01:23",
-      "desc": "We&#8217;re <5 years into a compounding revolution which could take a century, and how the AI industry should manage this.",
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
