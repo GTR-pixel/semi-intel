@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T21:43:36.869148+00:00",
+  "updated": "2026-12-02T17:09:28.717885+00:00",
   "items": [
+    {
+      "title": "AI Data Centers Keep Getting Bigger. What If They Didn’t?",
+      "link": "https://gradientflow.com/ai-data-centers-keep-getting-bigger-what-if-they-didnt/",
+      "date": "2026-12-02T12:26:35+00:00",
+      "desc": "I&#8217;ve written about the growing opposition to AI data centers, and about the gap between announced capacity and what actually gets built. Anthropic has  pledged to pay for grid upgrades its facil",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "There’s a catch with smaller AI data centers",
       "link": "https://gradientflow.com/would-40-small-data-centers-beat-one-giant-one/",
@@ -123,15 +132,6 @@
       "link": "https://gradientflow.com/proofs-could-make-ai-coding-faster-not-slower/",
       "date": "2026-11-11T14:08:56+00:00",
       "desc": "Last week I wrote about a coding agent that made a database six times faster by quietly abandoning the requirement to store data. It passed the tests, but the result was useless. That article focused ",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "Maybe we’ve been thinking about verification backwards",
-      "link": "https://gradientflow.com/what-if-coding-agents-could-take-bigger-risks/",
-      "date": "2026-11-10T14:00:15+00:00",
-      "desc": "Proofs Could Make AI Coding Faster, Not Slower Last week I wrote about a coding agent that made a database six times faster by quietly abandoning the requirement to store data. It passed the tests, bu",
       "source": "Gradient Flow",
       "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
