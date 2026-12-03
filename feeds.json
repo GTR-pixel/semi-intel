@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T17:09:28.717885+00:00",
+  "updated": "2026-12-03T18:57:16.152012+00:00",
   "items": [
+    {
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "date": "2026-12-02T19:56:47",
+      "desc": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+      "source": "Interconnects",
+      "sourceId": "interconnects",
+      "sourceColor": "#16a34a"
+    },
     {
       "title": "AI Data Centers Keep Getting Bigger. What If They Didn’t?",
       "link": "https://gradientflow.com/ai-data-centers-keep-getting-bigger-what-if-they-didnt/",
@@ -303,15 +312,6 @@
       "link": "https://www.interconnects.ai/p/open-source-ai-reading-list",
       "date": "2026-09-11T12:36:25",
       "desc": "How to get up to speed on open models and their implications.",
-      "source": "Interconnects",
-      "sourceId": "interconnects",
-      "sourceColor": "#16a34a"
-    },
-    {
-      "title": "One resignation turned the embers of AI fear into a wildfire",
-      "link": "https://www.interconnects.ai/p/one-resignation-turned-the-embers",
-      "date": "2026-09-10T15:28:52",
-      "desc": "Some quick notes on a truly weird week.",
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
