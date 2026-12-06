@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T08:25:52.749880+00:00",
+  "updated": "2026-12-06T17:20:35.882504+00:00",
   "items": [
+    {
+      "title": "The Case Against a Single AI Speed Limit",
+      "link": "https://gradientflow.com/the-case-against-a-single-ai-speed-limit/",
+      "date": "2026-12-06T14:00:26+00:00",
+      "desc": "The chief scientists at OpenAI and Anthropic recently shared internal measurements of how well successive generations of their models predict unseen data. Researchers call this pretraining loss, and i",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
       "link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
@@ -132,15 +141,6 @@
       "link": "https://gradientflow.com/anthropic-ipo-2/",
       "date": "2026-11-12T14:00:12+00:00",
       "desc": "When Anthropic filed for its IPO in October, my quick reaction was that the business is real, but the hard part comes next. The amended prospectus adds September-quarter results that sharpen my concer",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "Proofs Could Make AI Coding Faster, Not Slower",
-      "link": "https://gradientflow.com/proofs-could-make-ai-coding-faster-not-slower/",
-      "date": "2026-11-11T14:08:56+00:00",
-      "desc": "Last week I wrote about a coding agent that made a database six times faster by quietly abandoning the requirement to store data. It passed the tests, but the result was useless. That article focused ",
       "source": "Gradient Flow",
       "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
