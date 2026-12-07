@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-07T04:28:14.771849+00:00",
+  "updated": "2026-12-07T15:59:09.469763+00:00",
   "items": [
+    {
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "date": "2026-12-07T14:02:45+00:00",
+      "desc": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my wee",
+      "source": "Import AI",
+      "sourceId": "import-ai",
+      "sourceColor": "#7c3aed"
+    },
+    {
+      "title": "The AI Agents People Use at Home Are Showing Up at Work",
+      "link": "https://gradientflow.com/personal-agents-enterprise-work/",
+      "date": "2026-12-07T14:00:58+00:00",
+      "desc": "Over the past few months, I&#8217;ve talked to several friends whose households now rely on personal agents like Meta Muse, OpenAI Dots, and Grok Bot to run much of their daily lives. Unlike the AI as",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "The Case Against a Single AI Speed Limit",
       "link": "https://gradientflow.com/the-case-against-a-single-ai-speed-limit/",
@@ -137,15 +155,6 @@
       "sourceColor": "#7c3aed"
     },
     {
-      "title": "Revisiting Anthropic’s IPO: The Compute Timing Problem",
-      "link": "https://gradientflow.com/anthropic-ipo-2/",
-      "date": "2026-11-12T14:00:12+00:00",
-      "desc": "When Anthropic filed for its IPO in October, my quick reaction was that the business is real, but the hard part comes next. The amended prospectus adds September-quarter results that sharpen my concer",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
       "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
       "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
       "date": "2026-11-09T13:31:34+00:00",
@@ -267,15 +276,6 @@
       "link": "https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/",
       "date": "2026-10-05T12:32:30+00:00",
       "desc": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now When should you us",
-      "source": "Import AI",
-      "sourceId": "import-ai",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop",
-      "link": "https://jack-clark.net/2026/09/28/import-ai-474-platonic-mindspace-tpus-in-space-zhipu-starts-an-outer-rsi-loop/",
-      "date": "2026-09-28T12:32:03+00:00",
-      "desc": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Are minds patterns",
       "source": "Import AI",
       "sourceId": "import-ai",
       "sourceColor": "#7c3aed"
