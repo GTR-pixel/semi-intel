@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-08T04:52:17.381636+00:00",
+  "updated": "2026-12-08T16:07:37.240055+00:00",
   "items": [
+    {
+      "title": "What I’ve learned using decision models",
+      "link": "https://gradientflow.com/what-ive-learned-using-decision-models/",
+      "date": "2026-12-08T14:00:21+00:00",
+      "desc": "Where AI Decision Models Stand Today As 2026 draws to a close, I’ve been taking stock of new components that I think AI teams will increasingly find useful. A few weeks ago, I wrote about agent data r",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
+    {
+      "title": "AI Is Learning to Fix Its Own Mistakes",
+      "link": "https://gradientflow.com/ai-is-learning-to-fix-its-own-mistakes/",
+      "date": "2026-12-08T12:00:56+00:00",
+      "desc": "Improving a deployed model has meant one of two things. You retrain it, which takes a pipeline, a cluster and people who know how to run both. Or you surround it with prompts, tools and extra inferenc",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "RSI's human factors",
       "link": "https://www.interconnects.ai/p/rsis-human-factors",
@@ -128,15 +146,6 @@
       "sourceColor": "#7c3aed"
     },
     {
-      "title": "Something keeps showing up in AI agent deployments",
-      "link": "https://gradientflow.com/something-keeps-showing-up-in-ai-agent-deployments/",
-      "date": "2026-11-17T14:00:04+00:00",
-      "desc": "Building AI Agents Is Getting Easier. Running Them Isn&#8217;t. In August, I wrote about teams building very different AI products arriving at similar architectural choices. I distilled my research an",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
       "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
       "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
       "date": "2026-11-16T14:01:15+00:00",
@@ -153,15 +162,6 @@
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
-    },
-    {
-      "title": "8 Ways to Make Agent Memory Earn Its Keep",
-      "link": "https://gradientflow.com/8-ways-to-make-agent-memory-earn-its-keep/",
-      "date": "2026-11-13T12:00:51+00:00",
-      "desc": "I&#8217;ve argued that your AI should be better on day 500 than on day one. Two recent pieces got me thinking about what that takes in practice. One is Anthropic&#8217;s research on agent memory, and ",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
     },
     {
       "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
