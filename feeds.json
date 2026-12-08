@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T15:59:09.469763+00:00",
+  "updated": "2026-12-08T04:52:17.381636+00:00",
   "items": [
+    {
+      "title": "RSI's human factors",
+      "link": "https://www.interconnects.ai/p/rsis-human-factors",
+      "date": "2026-12-07T22:01:39",
+      "desc": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "source": "Interconnects",
+      "sourceId": "interconnects",
+      "sourceColor": "#16a34a"
+    },
     {
       "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
       "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
@@ -303,15 +312,6 @@
       "link": "https://www.interconnects.ai/p/where-i-stand-on-rsi",
       "date": "2026-09-19T15:42:20",
       "desc": "An &#8220;AI moderate&#8217;s&#8221; view on recent events and the trajectory of frontier models.",
-      "source": "Interconnects",
-      "sourceId": "interconnects",
-      "sourceColor": "#16a34a"
-    },
-    {
-      "title": "Open-Source AI & Open Models Reading List",
-      "link": "https://www.interconnects.ai/p/open-source-ai-reading-list",
-      "date": "2026-09-11T12:36:25",
-      "desc": "How to get up to speed on open models and their implications.",
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
