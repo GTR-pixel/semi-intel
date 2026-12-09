@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T01:58:42.256121+00:00",
+  "updated": "2026-12-09T14:26:34.058249+00:00",
   "items": [
+    {
+      "title": "Where AI Decision Models Stand Today",
+      "link": "https://gradientflow.com/where-ai-decision-models-stand-today/",
+      "date": "2026-12-09T12:44:31+00:00",
+      "desc": "As 2026 draws to a close, I’ve been taking stock of new components that I think AI teams will increasingly find useful. A few weeks ago, I wrote about agent data runtimes, which aim to give agents the",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "What I’ve learned using decision models",
       "link": "https://gradientflow.com/what-ive-learned-using-decision-models/",
@@ -134,15 +143,6 @@
       "desc": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now Chinese researchers optimize Huawei chips with a kernel improvement",
       "source": "Import AI",
       "sourceId": "import-ai",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "Building AI Agents Is Getting Easier. Running Them Isn’t.",
-      "link": "https://gradientflow.com/building-ai-agents-is-getting-easier-running-them-isnt/",
-      "date": "2026-11-18T13:33:41+00:00",
-      "desc": "In August, I wrote about teams building very different AI products arriving at similar architectural choices. I distilled my research and conversations into nine practical rules. I&#8217;ve since been",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
     },
     {
