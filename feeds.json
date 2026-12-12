@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-11T10:59:13.058662+00:00",
+  "updated": "2026-12-12T03:59:44.370142+00:00",
   "items": [
+    {
+      "title": "Advice for new people in ML",
+      "link": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "date": "2026-12-11T14:29:50",
+      "desc": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+      "source": "Interconnects",
+      "sourceId": "interconnects",
+      "sourceColor": "#16a34a"
+    },
+    {
+      "title": "AI Looks Different Depending on Who You Ask",
+      "link": "https://gradientflow.com/anthropic-interviews-2026/",
+      "date": "2026-12-11T12:00:17+00:00",
+      "desc": "Among the things I learned from Anthropic&#8217;s interviews with nearly half a million AI users in 180 countries is just how much national income matters. In richer countries, people worry most about",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "Where AI Decision Models Stand Today",
       "link": "https://gradientflow.com/where-ai-decision-models-stand-today/",
@@ -123,15 +141,6 @@
       "link": "https://gradientflow.com/what-is-an-agent-data-runtime/",
       "date": "2026-11-25T12:00:35+00:00",
       "desc": "Earlier this fall, I wrote about why the data stack is becoming less forgiving as AI agents start making decisions. Stale records, inconsistent definitions, and incorrect permissions can lead to opera",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "I think AI agents need a new data layer",
-      "link": "https://gradientflow.com/your-ai-agents-can-connect-to-data-now-what/",
-      "date": "2026-11-24T14:00:47+00:00",
-      "desc": "What Is an Agent Data Runtime? Earlier this fall, I wrote about why the data stack is becoming less forgiving as AI agents start making decisions. Stale records, inconsistent definitions, and incorrec",
       "source": "Gradient Flow",
       "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
@@ -303,15 +312,6 @@
       "link": "https://www.interconnects.ai/p/the-current-balance-of-power-in-open",
       "date": "2026-09-21T11:56:56",
       "desc": "The expanded form of a testimony I prepared for Congress.",
-      "source": "Interconnects",
-      "sourceId": "interconnects",
-      "sourceColor": "#16a34a"
-    },
-    {
-      "title": "Why I still haven’t bought into true RSI",
-      "link": "https://www.interconnects.ai/p/where-i-stand-on-rsi",
-      "date": "2026-09-19T15:42:20",
-      "desc": "An &#8220;AI moderate&#8217;s&#8221; view on recent events and the trajectory of frontier models.",
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
