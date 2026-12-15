@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-14T12:42:11.432369+00:00",
+  "updated": "2026-12-15T10:27:58.881454+00:00",
   "items": [
+    {
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "date": "2026-12-14T13:46:03",
+      "desc": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+      "source": "Interconnects",
+      "sourceId": "interconnects",
+      "sourceColor": "#16a34a"
+    },
+    {
+      "title": "What Happens When Hackers Get AI Agents",
+      "link": "https://gradientflow.com/artex-unpacked/",
+      "date": "2026-12-14T13:00:59+00:00",
+      "desc": "A lot of what made coding agents useful this year is finding its way into cybersecurity. In July, a developer released an open-source AI agent called ARTEX to help security professionals test computer",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "Advice for new people in ML",
       "link": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
@@ -134,15 +152,6 @@
       "desc": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at g",
       "source": "Import AI",
       "sourceId": "import-ai",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "What Is an Agent Data Runtime?",
-      "link": "https://gradientflow.com/what-is-an-agent-data-runtime/",
-      "date": "2026-11-25T12:00:35+00:00",
-      "desc": "Earlier this fall, I wrote about why the data stack is becoming less forgiving as AI agents start making decisions. Stale records, inconsistent definitions, and incorrect permissions can lead to opera",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
     },
     {
@@ -303,15 +312,6 @@
       "link": "https://www.interconnects.ai/p/debating-rsi-the-us-china-gap-and",
       "date": "2026-09-22T13:37:45",
       "desc": "Podcast #19",
-      "source": "Interconnects",
-      "sourceId": "interconnects",
-      "sourceColor": "#16a34a"
-    },
-    {
-      "title": "The current balance of power in open models",
-      "link": "https://www.interconnects.ai/p/the-current-balance-of-power-in-open",
-      "date": "2026-09-21T11:56:56",
-      "desc": "The expanded form of a testimony I prepared for Congress.",
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
