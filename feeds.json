@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-15T10:27:58.881454+00:00",
+  "updated": "2026-12-16T04:49:23.062646+00:00",
   "items": [
+    {
+      "title": "What if GPUs could share their local storage?",
+      "link": "https://gradientflow.com/your-gpus-are-probably-waiting-on-data/",
+      "date": "2026-12-15T14:00:18+00:00",
+      "desc": "The Missing Layer Between GPUs and Storage In recent issues I wrote about the agent data runtime and the judgment layer, two pieces of infrastructure AI teams have started to depend on. Both live near",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
+    {
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "date": "2026-12-15T12:02:51",
+      "desc": "+ a constant acceleration in local model adoption across 2026.",
+      "source": "Interconnects",
+      "sourceId": "interconnects",
+      "sourceColor": "#16a34a"
+    },
     {
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
       "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
@@ -123,15 +141,6 @@
       "link": "https://gradientflow.com/would-40-small-data-centers-beat-one-giant-one/",
       "date": "2026-12-01T14:00:44+00:00",
       "desc": "AI Data Centers Keep Getting Bigger. What If They Didn’t? I&#8217;ve written about the growing opposition to AI data centers, and about the gap between announced capacity and what actually gets built.",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "What Did Your Agent Actually Do?",
-      "link": "https://gradientflow.com/what-did-your-agent-actually-do-olki/",
-      "date": "2026-12-01T12:00:42+00:00",
-      "desc": "AI coding agents can pack file reads, code changes, tests, and network requests into a single shell command. Many logs record only that the tool ran, leaving teams with little detail about what happen",
       "source": "Gradient Flow",
       "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
@@ -306,15 +315,6 @@
       "source": "Import AI",
       "sourceId": "import-ai",
       "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "Debating RSI, the US-China Gap, and Jaggedness with JS Denain of Epoch AI",
-      "link": "https://www.interconnects.ai/p/debating-rsi-the-us-china-gap-and",
-      "date": "2026-09-22T13:37:45",
-      "desc": "Podcast #19",
-      "source": "Interconnects",
-      "sourceId": "interconnects",
-      "sourceColor": "#16a34a"
     },
     {
       "title": "The Cost of Time and AI Timelines",
