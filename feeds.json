@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-16T04:49:23.062646+00:00",
+  "updated": "2026-12-16T15:43:51.869762+00:00",
   "items": [
+    {
+      "title": "The Missing Layer Between GPUs and Storage",
+      "link": "https://gradientflow.com/the-missing-layer-between-gpus-and-storage/",
+      "date": "2026-12-16T13:55:17+00:00",
+      "desc": "In recent issues I wrote about the agent data runtime and the judgment layer, two pieces of infrastructure AI teams have started to depend on. Both live near the application. This time I want to go fu",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
+    {
+      "title": "Five Things to Weigh Before Tightening Chip Controls",
+      "link": "https://gradientflow.com/chip-export-controls-2026-12/",
+      "date": "2026-12-16T11:55:07+00:00",
+      "desc": "In June 2025, I wrote about the limits of semiconductor export controls. My concern at the time was that restrictions were giving Chinese companies more reasons to develop their own chips and more eff",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "What if GPUs could share their local storage?",
       "link": "https://gradientflow.com/your-gpus-are-probably-waiting-on-data/",
@@ -126,24 +144,6 @@
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
-    },
-    {
-      "title": "AI Data Centers Keep Getting Bigger. What If They Didn’t?",
-      "link": "https://gradientflow.com/ai-data-centers-keep-getting-bigger-what-if-they-didnt/",
-      "date": "2026-12-02T12:26:35+00:00",
-      "desc": "I&#8217;ve written about the growing opposition to AI data centers, and about the gap between announced capacity and what actually gets built. Anthropic has  pledged to pay for grid upgrades its facil",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "There’s a catch with smaller AI data centers",
-      "link": "https://gradientflow.com/would-40-small-data-centers-beat-one-giant-one/",
-      "date": "2026-12-01T14:00:44+00:00",
-      "desc": "AI Data Centers Keep Getting Bigger. What If They Didn’t? I&#8217;ve written about the growing opposition to AI data centers, and about the gap between announced capacity and what actually gets built.",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
     },
     {
       "title": "My recent talks on the state of post-training & open models",
