@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19T11:19:03.894293+00:00",
+  "updated": "2026-12-19T15:58:26.026331+00:00",
   "items": [
+    {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "date": "2026-12-19T14:24:43",
+      "desc": "Dear Anthropic: Knowledge in your hands isn&#8217;t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "source": "Interconnects",
+      "sourceId": "interconnects",
+      "sourceColor": "#16a34a"
+    },
     {
       "title": "The Missing Layer Between GPUs and Storage",
       "link": "https://gradientflow.com/the-missing-layer-between-gpus-and-storage/",
@@ -294,15 +303,6 @@
       "link": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
       "date": "2026-10-09T21:33:47",
       "desc": "I&#8217;ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn&#8217;t really know why I doubted it.",
-      "source": "Interconnects",
-      "sourceId": "interconnects",
-      "sourceColor": "#16a34a"
-    },
-    {
-      "title": "The Cyber Risk Discourse is Broken",
-      "link": "https://www.interconnects.ai/p/the-cyber-risk-discourse-is-broken",
-      "date": "2026-10-06T14:22:41",
-      "desc": "Open-weights, ideology, and acknowledging trade-offs.",
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
