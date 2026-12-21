@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T06:42:18.835312+00:00",
+  "updated": "2026-12-21T16:29:33.080302+00:00",
   "items": [
+    {
+      "title": "What Becomes Worth Verifying When Proofs Get Cheaper?",
+      "link": "https://gradientflow.com/what-software-is-worth-verifying/",
+      "date": "2026-12-21T13:00:01+00:00",
+      "desc": "Last month I wrote about how formal verification could make AI coding faster. Rather than relying solely on tests, we can mathematically prove that software meets certain requirements. Two recent proj",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
@@ -132,15 +141,6 @@
       "link": "https://gradientflow.com/personal-agents-enterprise-work/",
       "date": "2026-12-07T14:00:58+00:00",
       "desc": "Over the past few months, I&#8217;ve talked to several friends whose households now rely on personal agents like Meta Muse, OpenAI Dots, and Grok Bot to run much of their daily lives. Unlike the AI as",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "The Case Against a Single AI Speed Limit",
-      "link": "https://gradientflow.com/the-case-against-a-single-ai-speed-limit/",
-      "date": "2026-12-06T14:00:26+00:00",
-      "desc": "The chief scientists at OpenAI and Anthropic recently shared internal measurements of how well successive generations of their models predict unseen data. Researchers call this pretraining loss, and i",
       "source": "Gradient Flow",
       "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
