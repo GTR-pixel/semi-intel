@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T11:54:21.254384+00:00",
+  "updated": "2026-12-22T18:35:50.482090+00:00",
   "items": [
+    {
+      "title": "I scrapped my list of AI coding tips",
+      "link": "https://gradientflow.com/i-scrapped-my-list-of-ai-coding-tips/",
+      "date": "2026-12-22T14:00:43+00:00",
+      "desc": "Why Some Work Is Easier for AI Than We Think This has been another stellar year for frontier models, and two of the areas most impacted happen to be ones I know well: software development and mathemat",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "What Becomes Worth Verifying When Proofs Get Cheaper?",
       "link": "https://gradientflow.com/what-software-is-worth-verifying/",
@@ -134,15 +143,6 @@
       "desc": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my wee",
       "source": "Import AI",
       "sourceId": "import-ai",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "The AI Agents People Use at Home Are Showing Up at Work",
-      "link": "https://gradientflow.com/personal-agents-enterprise-work/",
-      "date": "2026-12-07T14:00:58+00:00",
-      "desc": "Over the past few months, I&#8217;ve talked to several friends whose households now rely on personal agents like Meta Muse, OpenAI Dots, and Grok Bot to run much of their daily lives. Unlike the AI as",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
     },
     {
