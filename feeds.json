@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-23T11:42:35.657462+00:00",
+  "updated": "2026-12-23T18:30:30.365702+00:00",
   "items": [
+    {
+      "title": "Why Some Work Is Easier for AI Than We Think",
+      "link": "https://gradientflow.com/why-some-work-is-easier-for-ai-than-we-think/",
+      "date": "2026-12-23T13:19:14+00:00",
+      "desc": "This has been another stellar year for frontier models, and two of the areas most impacted happen to be ones I know well: software development and mathematical research. My first instinct was to write",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
+    {
+      "title": "What I Read in 2026: AI, Markets, China, and a Few Great Memoirs",
+      "link": "https://gradientflow.com/2026-book-recommedations/",
+      "date": "2026-12-23T12:00:41+00:00",
+      "desc": "Table of Contents AI and the future of computing Inside stories of tech and industry Money, markets and wealth China and Japan Risk, constraints and better decisions Work, class and social change Memo",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "I scrapped my list of AI coding tips",
       "link": "https://gradientflow.com/i-scrapped-my-list-of-ai-coding-tips/",
@@ -105,24 +123,6 @@
       "link": "https://gradientflow.com/where-ai-decision-models-stand-today/",
       "date": "2026-12-09T12:44:31+00:00",
       "desc": "As 2026 draws to a close, I’ve been taking stock of new components that I think AI teams will increasingly find useful. A few weeks ago, I wrote about agent data runtimes, which aim to give agents the",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "What I’ve learned using decision models",
-      "link": "https://gradientflow.com/what-ive-learned-using-decision-models/",
-      "date": "2026-12-08T14:00:21+00:00",
-      "desc": "Where AI Decision Models Stand Today As 2026 draws to a close, I’ve been taking stock of new components that I think AI teams will increasingly find useful. A few weeks ago, I wrote about agent data r",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "AI Is Learning to Fix Its Own Mistakes",
-      "link": "https://gradientflow.com/ai-is-learning-to-fix-its-own-mistakes/",
-      "date": "2026-12-08T12:00:56+00:00",
-      "desc": "Improving a deployed model has meant one of two things. You retrain it, which takes a pipeline, a cluster and people who know how to run both. Or you surround it with prompts, tools and extra inferenc",
       "source": "Gradient Flow",
       "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
