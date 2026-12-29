@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T10:18:38.318283+00:00",
+  "updated": "2026-12-29T18:11:14.204775+00:00",
   "items": [
+    {
+      "title": "why is buying data still so hard?",
+      "link": "https://gradientflow.com/what-data-is-your-ai-missing/",
+      "date": "2026-12-29T14:00:07+00:00",
+      "desc": "Your AI Needs Data You Don&#8217;t Have As we reach the close of 2026, I&#8217;m reminded of why I named my podcast The Data Exchange in 2019. I&#8217;ve long been interested in how companies buy, sel",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "Why Some Work Is Easier for AI Than We Think",
       "link": "https://gradientflow.com/why-some-work-is-easier-for-ai-than-we-think/",
@@ -114,15 +123,6 @@
       "link": "https://gradientflow.com/anthropic-interviews-2026/",
       "date": "2026-12-11T12:00:17+00:00",
       "desc": "Among the things I learned from Anthropic&#8217;s interviews with nearly half a million AI users in 180 countries is just how much national income matters. In richer countries, people worry most about",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "Where AI Decision Models Stand Today",
-      "link": "https://gradientflow.com/where-ai-decision-models-stand-today/",
-      "date": "2026-12-09T12:44:31+00:00",
-      "desc": "As 2026 draws to a close, I’ve been taking stock of new components that I think AI teams will increasingly find useful. A few weeks ago, I wrote about agent data runtimes, which aim to give agents the",
       "source": "Gradient Flow",
       "sourceId": "gradient-flow",
       "sourceColor": "#7c3aed"
