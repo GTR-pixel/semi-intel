@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T18:11:14.204775+00:00",
+  "updated": "2026-12-29T23:49:31.077791+00:00",
   "items": [
+    {
+      "title": "2026 Interconnects year in review",
+      "link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "date": "2026-12-29T21:40:05",
+      "desc": "Four years writing every week about AI.",
+      "source": "Interconnects",
+      "sourceId": "interconnects",
+      "sourceColor": "#16a34a"
+    },
     {
       "title": "why is buying data still so hard?",
       "link": "https://gradientflow.com/what-data-is-your-ai-missing/",
@@ -297,15 +306,6 @@
       "source": "Import AI",
       "sourceId": "import-ai",
       "sourceColor": "#7c3aed"
-    },
-    {
-      "title": "I expect rapid progress but not towards general superintelligence",
-      "link": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
-      "date": "2026-10-09T21:33:47",
-      "desc": "I&#8217;ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn&#8217;t really know why I doubted it.",
-      "source": "Interconnects",
-      "sourceId": "interconnects",
-      "sourceColor": "#16a34a"
     },
     {
       "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
