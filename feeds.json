@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T12:08:51.153138+00:00",
+  "updated": "2026-12-30T19:47:39.182574+00:00",
   "items": [
+    {
+      "title": "Your AI Needs Data You Don’t Have",
+      "link": "https://gradientflow.com/your-ai-needs-data-you-dont-have/",
+      "date": "2026-12-30T13:21:42+00:00",
+      "desc": "As we reach the close of 2026, I&#8217;m reminded of why I named my podcast The Data Exchange in 2019. I&#8217;ve long been interested in how companies buy, sell, and share data. We&#8217;ve since mad",
+      "source": "Gradient Flow",
+      "sourceId": "gradient-flow",
+      "sourceColor": "#7c3aed"
+    },
     {
       "title": "2026 Interconnects year in review",
       "link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
@@ -126,15 +135,6 @@
       "source": "Interconnects",
       "sourceId": "interconnects",
       "sourceColor": "#16a34a"
-    },
-    {
-      "title": "AI Looks Different Depending on Who You Ask",
-      "link": "https://gradientflow.com/anthropic-interviews-2026/",
-      "date": "2026-12-11T12:00:17+00:00",
-      "desc": "Among the things I learned from Anthropic&#8217;s interviews with nearly half a million AI users in 180 countries is just how much national income matters. In richer countries, people worry most about",
-      "source": "Gradient Flow",
-      "sourceId": "gradient-flow",
-      "sourceColor": "#7c3aed"
     },
     {
       "title": "RSI's human factors",
